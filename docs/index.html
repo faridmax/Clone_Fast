@@ -77,6 +77,12 @@ h2{font-size:clamp(28px,4vw,38px);margin:0 0 8px;letter-spacing:-.01em}
 .card li{margin:6px 0}
 .ok li::marker{content:"✓  ";color:var(--brand);font-weight:700}
 .no li::marker{content:"✕  ";color:#C0392B;font-weight:700}
+.warn{background:var(--accent-soft);border-color:transparent;color:var(--warn-ink);margin-bottom:32px}
+.warn p{margin:0 0 10px}
+.warn p:last-child{margin:0}
+.method{font-size:22px;margin:32px 0 14px}
+.tag{font-size:13px;font-weight:700;background:var(--brand);color:var(--brand-ink);border-radius:99px;padding:3px 10px;vertical-align:middle;margin-left:6px}
+.small{font-size:15px;color:var(--muted);margin:12px 0 0}
 .note{background:var(--accent-soft);color:var(--warn-ink);border-radius:16px;padding:16px 20px;margin-top:20px}
 
 .install{counter-reset:i;list-style:none;padding:0;margin:0;display:grid;gap:14px}
@@ -126,7 +132,8 @@ footer{padding:28px 0 40px;color:var(--muted);font-size:14px;text-align:center;b
         <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M11 4v10.2l-4.6-4.6L5 11l7 7 7-7-1.4-1.4-4.6 4.6V4zM4 20h16v2H4z"/></svg>
         <span>Télécharger l'APK<small>Version 1.0 · 1,1 Mo · Android 6 et plus</small></span>
       </a>
-      <p class="meta">À installer sur <strong>les deux</strong> téléphones · Gratuit · Code source ouvert</p>
+      <p class="meta">À installer sur <strong>les deux</strong> téléphones · Gratuit · Code source ouvert<br>
+        Bloqué par Play Protect ? <a href="#installer">Installez-le depuis un PC</a></p>
       <div class="chips"><span class="chip">Chiffré de bout en bout</span><span class="chip">Reprise après coupure</span><span class="chip">Aucun doublon</span></div>
     </div>
     <div class="hero-shots" aria-hidden="true">
@@ -235,15 +242,31 @@ footer{padding:28px 0 40px;color:var(--muted);font-size:14px;text-align:center;b
 
 <section id="installer">
   <div class="wrap">
-    <h2>Installer l'APK</h2>
-    <p class="sub">Clone Fast n'est pas sur le Play Store : on l'installe directement, sur chacun des deux téléphones.</p>
+    <h2>Installer l'application</h2>
+    <p class="sub">Clone Fast n'est pas sur le Play Store : on l'installe sur chacun des deux téléphones.</p>
+
+    <div class="card warn">
+      <h3>« Appli bloquée pour protéger votre appareil » ?</h3>
+      <p>Sur beaucoup de téléphones, Google Play Protect bloque l'installation faite depuis le téléphone, sans bouton pour passer outre. Il bloque d'office les applications hors Play Store qui demandent l'accès aux <strong>SMS</strong>, car les fausses applications s'en servent pour voler les codes bancaires reçus par SMS. Clone Fast en a besoin pour copier vos SMS : ce n'est pas un défaut de l'application.</p>
+      <p>Une installation faite <strong>depuis un PC, par câble USB</strong>, n'est pas concernée. C'est la méthode recommandée.</p>
+    </div>
+
+    <h3 class="method">Par câble, depuis un PC Windows <span class="tag">recommandé</span></h3>
+    <ol class="install">
+      <li>Sur le téléphone, activez le <strong>débogage USB</strong> : Paramètres › À propos du téléphone › touchez 7 fois « Numéro de build », puis Paramètres › Système › Options pour les développeurs › <strong>Débogage USB</strong>.</li>
+      <li>Sur le PC, téléchargez <a href="https://github.com/faridmax/Clone_Fast/releases/latest/download/Installer-Clone-Fast.zip">Installer-Clone-Fast.zip</a> et décompressez-le.</li>
+      <li>Branchez le téléphone et double-cliquez sur <strong>Installer-Clone-Fast.bat</strong>. Sur le téléphone, touchez <strong>Autoriser</strong> quand il demande d'autoriser le débogage USB.</li>
+      <li>Clone Fast s'installe avec ses autorisations déjà accordées, puis s'ouvre. Recommencez avec l'autre téléphone, puis débranchez : le transfert se fait par le Wi-Fi.</li>
+    </ol>
+    <p class="small">Le script télécharge si besoin l'outil ADB officiel de Google. <a href="https://github.com/faridmax/Clone_Fast/blob/main/installation/LISEZMOI.md">Guide complet et dépannage</a>.</p>
+
+    <h3 class="method">Directement sur le téléphone</h3>
     <ol class="install">
       <li>Sur le téléphone, touchez <a href="https://github.com/faridmax/Clone_Fast/releases/latest/download/CloneFast.apk">Télécharger l'APK</a>.</li>
       <li>Ouvrez le fichier <strong>CloneFast.apk</strong> depuis la notification ou l'application Fichiers.</li>
-      <li>Si Android le demande, autorisez votre navigateur à « installer des applications inconnues », puis revenez en arrière.</li>
-      <li>Touchez <strong>Installer</strong>. Si Play Protect affiche un avertissement, choisissez « Installer quand même ».</li>
+      <li>Si Android le demande, autorisez votre navigateur à « installer des applications inconnues », puis touchez <strong>Installer</strong>.</li>
     </ol>
-    <div class="note">Si l'autorisation SMS reste grisée (« paramètre restreint »), ouvrez Paramètres › Applications › Clone Fast › menu ⋮ › <strong>Autoriser les paramètres restreints</strong>, puis relancez.</div>
+    <div class="note">Si l'autorisation SMS reste grisée (« paramètre restreint ») : Paramètres › Applications › Clone Fast › menu ⋮ › <strong>Autoriser les paramètres restreints</strong>. En dernier recours, vous pouvez désactiver temporairement Play Protect (Play Store › profil › Play Protect › ⚙), installer Clone Fast, puis <strong>le réactiver aussitôt</strong>.</div>
   </div>
 </section>
 

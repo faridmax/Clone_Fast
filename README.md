@@ -5,6 +5,8 @@
 ### [⬇ Télécharger CloneFast.apk](https://github.com/faridmax/Clone_Fast/releases/latest/download/CloneFast.apk)
 Version 1.0 · 1,1 Mo · Android 6 et plus · à installer sur **les deux** téléphones
 
+> **« Appli bloquée pour protéger votre appareil » ?** Google Play Protect bloque l'installation depuis le téléphone, car Clone Fast demande l'accès aux SMS. Installez-le depuis un PC avec le câble USB : [⬇ Installer-Clone-Fast.zip](https://github.com/faridmax/Clone_Fast/releases/latest/download/Installer-Clone-Fast.zip) (double-clic, mode d'emploi dans [installation/LISEZMOI.md](installation/LISEZMOI.md)).
+
 Page de présentation : https://faridmax.github.io/Clone_Fast/
 
 <p>
@@ -44,9 +46,27 @@ Si la connexion est coupée, relancez le transfert : ce qui a déjà été copi�
 
 **WhatsApp** : pour les discussions, utilisez son transfert intégré (Paramètres › Discussions › Transférer les discussions).
 
-## Installer l'APK
+## Installer l'application
 
-Ouvrez le fichier téléchargé, autorisez l'installation d'applications inconnues si Android le demande, puis touchez **Installer**. Si l'autorisation SMS reste grisée (« paramètre restreint »), ouvrez Paramètres › Applications › Clone Fast › ⋮ › **Autoriser les paramètres restreints**.
+### Pourquoi Play Protect la bloque
+
+Sur beaucoup de téléphones, ouvrir `CloneFast.apk` sur le téléphone affiche « **Appli bloquée pour protéger votre appareil** » (Google Play Protect), sans bouton pour passer outre. Google bloque d'office les applications installées hors Play Store qui demandent l'accès aux **SMS**, car les fausses applications s'en servent pour voler les codes bancaires reçus par SMS. Clone Fast en a besoin pour copier les SMS. Ce n'est donc pas un défaut de l'application, et son contenu n'y change rien.
+
+Une installation faite **depuis un PC par câble USB** (outil ADB de Google) n'est pas concernée par ce blocage.
+
+### Par câble, depuis un PC Windows (recommandé)
+
+1. Sur le téléphone, activez le **débogage USB** : Paramètres › À propos du téléphone › touchez 7 fois « Numéro de build », puis Paramètres › Système › Options pour les développeurs › **Débogage USB**.
+2. Téléchargez **[Installer-Clone-Fast.zip](https://github.com/faridmax/Clone_Fast/releases/latest/download/Installer-Clone-Fast.zip)** (contenu : dossier [`installation/`](installation/)), décompressez-le, branchez le téléphone et double-cliquez sur **Installer-Clone-Fast.bat**.
+3. Touchez **Autoriser** sur le téléphone quand il demande d'autoriser le débogage USB.
+
+Le script télécharge si besoin l'outil ADB officiel de Google, installe Clone Fast en accordant d'avance les autorisations, puis l'ouvre. Faites-le sur les deux téléphones. Guide complet et dépannage : [installation/LISEZMOI.md](installation/LISEZMOI.md).
+
+### Directement sur le téléphone
+
+Si Play Protect ne bloque pas votre téléphone, ouvrez le fichier téléchargé, autorisez l'installation d'applications inconnues si Android le demande, puis touchez **Installer**. Si l'autorisation SMS reste grisée (« paramètre restreint »), ouvrez Paramètres › Applications › Clone Fast › ⋮ › **Autoriser les paramètres restreints**.
+
+En dernier recours, vous pouvez désactiver temporairement Play Protect (Play Store › profil › Play Protect › ⚙ › « Analyser les applis avec Play Protect »), installer Clone Fast, puis **le réactiver aussitôt**.
 
 ## Sécurité
 
