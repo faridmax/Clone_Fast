@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Politique de confidentialité · Clone Fast</title>
+<meta name="description" content="Politique de confidentialité de l'application Android Clone Fast.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 108 108'%3E%3Ccircle cx='54' cy='54' r='50' fill='%230B5D57'/%3E%3Crect x='29' y='34' width='22' height='40' rx='3' fill='%23fff'/%3E%3Crect x='57' y='34' width='22' height='40' rx='3' fill='%23FFC857'/%3E%3Cpath d='M37 50h16v-6l11 9-11 9v-6H37z' fill='%23FFC857' stroke='%230B5D57' stroke-width='2'/%3E%3C/svg%3E">
+<style>
+:root{--bg:#F6F8F7;--surface:#FFFFFF;--ink:#13201E;--muted:#4D5C59;--line:#DCE5E2;--brand:#0B5D57;--brand-soft:#CFE9E5}
+@media (prefers-color-scheme: dark){:root{--bg:#0F1413;--surface:#172120;--ink:#E5EEEC;--muted:#A3B5B1;--line:#263533;--brand:#7FD3CA;--brand-soft:#0B4A45}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.65 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+a{color:var(--brand)}
+.wrap{max-width:760px;margin:0 auto;padding:0 18px}
+header{padding:18px 0;border-bottom:1px solid var(--line)}
+.logo{display:inline-flex;align-items:center;gap:10px;font-weight:800;font-size:20px;color:var(--ink);text-decoration:none}
+.logo svg{width:34px;height:34px}
+main{padding:32px 0 48px}
+h1{font-size:clamp(28px,5vw,38px);line-height:1.15;margin:0 0 6px}
+.date{color:var(--muted);margin:0 0 28px}
+h2{font-size:21px;margin:32px 0 8px}
+.box{background:var(--brand-soft);border-radius:16px;padding:16px 20px;margin:0 0 8px}
+.box p{margin:0}
+ul{padding-left:22px}
+li{margin:4px 0}
+table{width:100%;border-collapse:collapse;font-size:15px;background:var(--surface);border-radius:12px;overflow:hidden}
+th,td{text-align:left;padding:10px 12px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-weight:700}
+.scroll{overflow-x:auto}
+footer{padding:24px 0 40px;color:var(--muted);font-size:14px;text-align:center;border-top:1px solid var(--line)}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+  <a class="logo" href="./">
+    <svg viewBox="0 0 108 108" aria-hidden="true"><circle cx="54" cy="54" r="50" fill="#0B5D57"/><rect x="29" y="34" width="22" height="40" rx="3" fill="#fff"/><rect x="57" y="34" width="22" height="40" rx="3" fill="#FFC857"/><path d="M37 50h16v-6l11 9-11 9v-6H37z" fill="#FFC857" stroke="#0B5D57" stroke-width="2"/></svg>
+    Clone Fast
+  </a>
+</div></header>
+
+<main class="wrap">
+  <h1>Politique de confidentialité</h1>
+  <p class="date">En vigueur au 7 décembre 2026</p>
+
+  <div class="box"><p><strong>En bref :</strong> Clone Fast copie vos données directement d'un de vos téléphones à l'autre, par votre réseau Wi-Fi local, de façon chiffrée. Aucune donnée n'est envoyée à l'éditeur ni à qui que ce soit d'autre. L'application n'a ni compte, ni serveur, ni publicité, ni outil de mesure d'audience.</p></div>
+
+  <h2>Les données auxquelles l'application accède</h2>
+  <p>Pour faire son travail, Clone Fast lit les données que vous choisissez de transférer sur l'ancien téléphone et les écrit sur le nouveau :</p>
+  <div class="scroll"><table>
+    <tr><th>Données</th><th>Pourquoi</th></tr>
+    <tr><td>Contacts</td><td>Les copier, avec leur photo, sur le nouveau téléphone.</td></tr>
+    <tr><td>SMS et MMS</td><td>Copier vos conversations. Sur le nouveau téléphone, Android n'autorise l'écriture des SMS qu'à l'application SMS par défaut : Clone Fast vous demande de la choisir le temps du transfert, puis vous invite à remettre votre application habituelle.</td></tr>
+    <tr><td>Journal d'appels</td><td>Copier l'historique des appels reçus, émis et manqués.</td></tr>
+    <tr><td>Agenda</td><td>Copier les événements enregistrés sur le téléphone.</td></tr>
+    <tr><td>Photos, vidéos et fichiers</td><td>Copier le contenu du stockage du téléphone et de la carte SD. Cela demande l'accès à tous les fichiers.</td></tr>
+    <tr><td>Liste des applications installées</td><td>Vous proposer, sur le nouveau téléphone, de réinstaller les mêmes applications depuis le Play Store. Seuls leur nom et leur identifiant sont transmis.</td></tr>
+    <tr><td>Nom du téléphone</td><td>Afficher sur l'autre téléphone à quel appareil vous êtes connecté.</td></tr>
+  </table></div>
+
+  <h2>Où vont vos données</h2>
+  <ul>
+    <li><strong>Uniquement vers votre autre téléphone</strong>, par le réseau Wi-Fi local (ou le partage de connexion de l'un des deux). Rien ne passe par Internet ni par un serveur.</li>
+    <li>Le transfert ne commence qu'après que vous avez vérifié le même code à 6 chiffres sur les deux téléphones. Il est chiffré de bout en bout (échange de clés ECDH P-256, chiffrement AES-256-GCM) : un autre appareil du réseau ne peut ni le lire, ni s'y insérer.</li>
+    <li>L'éditeur de Clone Fast ne reçoit, ne stocke et ne vend aucune donnée. Aucune donnée n'est partagée avec des tiers.</li>
+    <li>L'autorisation « Internet » sert seulement à la connexion locale entre les deux téléphones.</li>
+  </ul>
+
+  <h2>Conservation et suppression</h2>
+  <ul>
+    <li>Les données copiées deviennent vos contacts, messages, événements et fichiers ordinaires sur le nouveau téléphone. Vous les gérez ensuite comme d'habitude.</li>
+    <li>Rien n'est effacé de l'ancien téléphone.</li>
+    <li>La liste des applications à réinstaller est gardée dans l'espace privé de Clone Fast. Une application en disparaît une fois installée ou retirée de la liste. Désinstaller Clone Fast supprime cette liste.</li>
+  </ul>
+
+  <h2>Enfants</h2>
+  <p>Clone Fast ne s'adresse pas spécifiquement aux enfants et ne collecte aucune donnée les concernant.</p>
+
+  <h2>Modifications</h2>
+  <p>Si cette politique change, la nouvelle version sera publiée sur cette page avec sa date d'entrée en vigueur.</p>
+
+  <h2>Contact</h2>
+  <p>Pour toute question sur cette politique ou sur vos données, ouvrez une demande sur <a href="https://github.com/faridmax/Clone_Fast/issues">la page du projet sur GitHub</a>, ou écrivez à l'adresse de contact indiquée sur la fiche Play Store de l'application.</p>
+</main>
+
+<footer><div class="wrap"><a href="./">Clone Fast</a> · Politique de confidentialité</div></footer>
+</body>
+</html>
